@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: mattllama
+  description: Python app that displays time - named mattllama
+  annotations:
+    github.com/project-slug: mallama-org/mattllama
+    backstage.io/techdocs-ref: dir:.
+spec:
+  type: service
+  owner: development
+  lifecycle: experimental
