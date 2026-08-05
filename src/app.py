@@ -29,7 +29,7 @@ def info():
     return jsonify({
     	'time': datetime.datetime.now().strftime("%I:%M:%S%p  on %B %d, %Y"),
     	'hostname': socket.gethostname(),
-        'message': 'You can do it! >:)',
+        'message': 'You can do it! >:^)',
         'deployed_on': 'ArgoCD!',
         'env': 'dev'
     })
